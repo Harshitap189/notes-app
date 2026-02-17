@@ -1,27 +1,29 @@
 <header class="p-3 bg-dark text-white">
     <div class="">
       <div class="d-flex flex-wrap align-items-center justify-content-center justify-content-lg-start">
-        <a href="/" class="d-flex align-items-center mb-2 mb-lg-0 text-white text-decoration-none">
-         <svg xmlns="http://www.w3.org/2000/svg" height="60px" viewBox="0 -960 960 960" width="70px" fill="#ffff"><path d="M595-355q-35-35-35-85t35-85q35-35 85-35t85 35q35 35 35 85t-35 85q-35 35-85 35t-85-35Zm113.5-56.5Q720-423 720-440t-11.5-28.5Q697-480 680-480t-28.5 11.5Q640-457 640-440t11.5 28.5Q663-400 680-400t28.5-11.5ZM440-40v-116q0-21 10-39.5t28-29.5q32-19 67.5-31.5T618-275l62 75 62-75q37 6 72 18.5t67 31.5q18 11 28.5 29.5T920-156v116H440Zm79-80h123l-54-66q-18 5-35 13t-34 17v36Zm199 0h122v-36q-16-10-33-17.5T772-186l-54 66Zm-76 0Zm76 0Zm-518 0q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h560q33 0 56.5 23.5T840-760v200q-16-20-35-38t-45-24v-138H200v560h166q-3 11-4.5 22t-1.5 22v36H200Zm80-480h280q26-20 57-30t63-10v-40H280v80Zm0 160h200q0-21 4.5-41t12.5-39H280v80Zm0 160h138q11-9 23.5-16t25.5-13v-51H280v80Zm-80 80v-560 137-17 440Zm480-240Z"/></svg>
+        <a href="/" class="d-flex align-items-center mb-2 mb-lg-0">
+          <%= image_tag "https://www.youpro.store/static/media/note-logo.1720899a.png",width:"60"%>
+          <h4 class="col-1 fw-bold text-warning text-decoration-underline">Notes App</h4>
         </a>
+
 
         <ul class="nav col-12 col-lg-auto me-lg-auto mb-2 justify-content-center mb-md-0 p-2">
           <li class="row nav-item">
             <a href="#" class="nav-link px-2  col-1 ">
-               <svg xmlns="http://www.w3.org/2000/svg" class="col" height="28px" viewBox="0 -960 960 960" width="26px" fill="#ffff"><path d="M240-200h120v-240h240v240h120v-360L480-740 240-560v360Zm-80 80v-480l320-240 320 240v480H520v-240h-80v240H160Zm320-350Z"/></svg>
-               <%= link_to "Home",root_path,class:"nav-link col text-white fw-bold" %>
+               <svg xmlns="http://www.w3.org/2000/svg" class="col" height="28px" viewBox="0 -960 960 960" width="26px" fill="#f3b509"><path d="M240-200h120v-240h240v240h120v-360L480-740 240-560v360Zm-80 80v-480l320-240 320 240v480H520v-240h-80v240H160Zm320-350Z"/></svg>
+               <%= link_to "Home",root_path,class:"nav-link col text-warning fw-bold" %>
             </a>
           </li>
           <li class="row nav-item">
             <a href="#" class="nav-link px-2  col-1 ">
-                <svg xmlns="http://www.w3.org/2000/svg" height="25px" viewBox="0 -960 960 960" width="25px" fill="#ffff"><path d="m648-140 112-112v92h40v-160H640v40h92L620-168l28 28Zm-448 20q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h560q33 0 56.5 23.5T840-760v268q-19-9-39-15.5t-41-9.5v-243H200v560h242q3 22 9.5 42t15.5 38H200Zm0-120v40-560 243-3 280Zm80-40h163q3-21 9.5-41t14.5-39H280v80Zm0-160h244q32-30 71.5-50t84.5-27v-3H280v80Zm0-160h400v-80H280v80ZM720-40q-83 0-141.5-58.5T520-240q0-83 58.5-141.5T720-440q83 0 141.5 58.5T920-240q0 83-58.5 141.5T720-40Z"/></svg>
-                <%= link_to "Notes",notes_path,class:"nav-link col text-white fw-bold"%>
+                <svg xmlns="http://www.w3.org/2000/svg" height="25px" viewBox="0 -960 960 960" width="25px" fill="#f3b509"><path d="m648-140 112-112v92h40v-160H640v40h92L620-168l28 28Zm-448 20q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h560q33 0 56.5 23.5T840-760v268q-19-9-39-15.5t-41-9.5v-243H200v560h242q3 22 9.5 42t15.5 38H200Zm0-120v40-560 243-3 280Zm80-40h163q3-21 9.5-41t14.5-39H280v80Zm0-160h244q32-30 71.5-50t84.5-27v-3H280v80Zm0-160h400v-80H280v80ZM720-40q-83 0-141.5-58.5T520-240q0-83 58.5-141.5T720-440q83 0 141.5 58.5T920-240q0 83-58.5 141.5T720-40Z"/></svg>
+                <%= link_to "Notes",notes_path,class:"nav-link col text-warning fw-bold"%>
             </a>
           </li>
           <li class="row nav-item">
             <a href="#" class="nav-link px-2  col-1 ">
-                <svg xmlns="http://www.w3.org/2000/svg" class="col" height="25px" viewBox="0 -960 960 960" width="25px" fill="#ffff"><path d="M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h560q33 0 56.5 23.5T840-760v268q-19-9-39-15.5t-41-9.5v-243H200v560h242q3 22 9.5 42t15.5 38H200Zm0-120v40-560 243-3 280Zm80-40h163q3-21 9.5-41t14.5-39H280v80Zm0-160h244q32-30 71.5-50t84.5-27v-3H280v80Zm0-160h400v-80H280v80ZM720-40q-83 0-141.5-58.5T520-240q0-83 58.5-141.5T720-440q83 0 141.5 58.5T920-240q0 83-58.5 141.5T720-40Zm-20-80h40v-100h100v-40H740v-100h-40v100H600v40h100v100Z"/></svg>
-               <%= link_to "Add Notes",new_note_path,class:"nav-link col text-white fw-bold"%>
+                <svg xmlns="http://www.w3.org/2000/svg" class="col" height="25px" viewBox="0 -960 960 960" width="25px" fill="#f3b509"><path d="M200-120q-33 0-56.5-23.5T120-200v-560q0-33 23.5-56.5T200-840h560q33 0 56.5 23.5T840-760v268q-19-9-39-15.5t-41-9.5v-243H200v560h242q3 22 9.5 42t15.5 38H200Zm0-120v40-560 243-3 280Zm80-40h163q3-21 9.5-41t14.5-39H280v80Zm0-160h244q32-30 71.5-50t84.5-27v-3H280v80Zm0-160h400v-80H280v80ZM720-40q-83 0-141.5-58.5T520-240q0-83 58.5-141.5T720-440q83 0 141.5 58.5T920-240q0 83-58.5 141.5T720-40Zm-20-80h40v-100h100v-40H740v-100h-40v100H600v40h100v100Z"/></svg>
+               <%= link_to "Add Notes",new_note_path,class:"nav-link col text-warning fw-bold"%>
             </a>
           </li>
         </ul>
@@ -30,7 +32,7 @@
           <% submit_tag "search",class:"btn btn-light rounded btn-sm "%>
         <% end %>
 
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="#ffff" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-users" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="#f3b509" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-users" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
 
         <div class="text-end nav-item ">
             <% if user_signed_in? %>
@@ -43,14 +45,14 @@
 
                     <li class="nav-item">
                         <a href="#" class="nav-link">
-                            <%= link_to 'Sign Out', destroy_user_session_path, class: "nav-link btn-danger rounded-pill text-white fw-bold mb-3" ,data:{turbo_method: :delete} , data:{confirm:"Are Sure we want to logout?"}%>
+                            <%= link_to 'Sign Out', destroy_user_session_path, class: "nav-link btn-danger text-dark rounded-pill  fw-bold mb-3" ,data:{turbo_method: :delete} , data:{confirm:"Are Sure we want to logout?"}%>
                         </a>
                     </li>
                 </ul>
             <% else %>
                 <li class="nav-item ">
                     <a href="#" class="nav-link">
-                      <%= link_to "Sign In", new_user_session_path, class: 'nav-link  btn-danger rounded-pill text-white fw-bold mb-3 p-2'%>
+                      <%= link_to "Sign In", new_user_session_path, class: 'nav-link  btn-warning rounded-pill  text-dark fw-bold mb-3 p-2'%>
                     </a>
                 </li>
              <%end%>
