@@ -1,0 +1,17 @@
+<p style="color: green"><%= notice %></p>
+<div class="card col-lg-8 mx-auto shadow-sm border-light p-2  ">
+  <div class="card-body">
+    <%= render @note %>
+  </div>
+
+  <div>
+      <%= button_to "Destroy this note", @note, method: :delete ,class:"btn btn-danger"%>
+
+    <div class="text-end fw-bold">
+          <%= link_to "Edit this note", edit_note_path(@note) %> |
+    <%= link_to "Back to notes", notes_path %>
+
+    </div>
+
+  </div>
+</div>

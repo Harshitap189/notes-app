@@ -1,0 +1,16 @@
+<% content_for :title, "New note" %>
+<div class="card col-lg-6 mx-auto shadow-sm bg-light p-2 border-light mt-3 ">
+  <div class="card-header">
+    <h1 class="text-center fw-bold text-decoration-underline">New note</h1>
+  </div>
+  <div class="card-body">
+    <%= render "form", note: @note %>
+
+    <br>
+
+    <div class=" fw-bold">
+      <%= link_to "Back to notes", notes_path %>|
+      <%= link_to "Back to home",root_path %>
+    </div>
+  </div>
+</div>

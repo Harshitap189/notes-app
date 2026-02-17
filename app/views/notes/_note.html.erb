@@ -1,0 +1,26 @@
+<div id="<%= dom_id note %>"> 
+  <div class="col">
+    <div class="card bg-light text-dark mb-2 border-0 ">
+      <div class=" card-header text-center fw-bold   text-decoration-underline">
+          <h5 class="col fw-bold ">
+            <strong>User:-</strong>
+            <%= note.user_id %>
+          </h5>
+
+        <h5 class=" fw-bold col"><strong>Title:-</strong> <%=note.title%></h5>
+
+      </div>
+      <div class="card-body">
+        <p class="card-text fw-bold"> <%=note.description%>.</p>
+      </div>
+      <div class="card-footer bg-transparent text-center ">
+        <%= link_to "view",note_path(note),class:"btn btn-dark"%>
+      </div>
+
+
+    </div>
+   </div>
+</div>
+
+
+
